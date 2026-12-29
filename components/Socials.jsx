@@ -13,20 +13,20 @@ export default function Socials() {
         className=""
         href="https://facebook.com"
         target="_blank"
-        rel="noopenr noreferrer "
+        rel="noopener noreferrer"
       >
         <FaFacebook className="hover:text-[var(--deep-orange)]  transition " />
       </a>
-      <a href="https://x.com" target="_blank" rel="noopenr noreferrer">
+      <a href="https://x.com" target="_blank" rel="noopener noreferrer">
         <FaTwitter className="hover:text-[var(--deep-orange)] transition" />
       </a>
-      <a href="https://instagram.com" target="_blank" rel="noopenr noreferrer">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
         <FaInstagram className="hover:text-[var(--deep-orange)]  transition" />
       </a>
-      <a href="https://youtube.com" target="_blank" rel="noopenr noreferrer">
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
         <FaYoutube className="hover:text-[var(--deep-orange)] transition" />
       </a>
-      <a href="https://pintrest.com" target="_blank" rel="noopenr noreferrer">
+      <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">
         <FaPinterest className="hover:text-[var(--deep-orange)]  transition" />
       </a>
     </div>

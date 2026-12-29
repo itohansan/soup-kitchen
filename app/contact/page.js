@@ -42,8 +42,6 @@ export default function HeroImage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("form submotted", formData);
-
     setFormData({
       name: "",
       email: "",
