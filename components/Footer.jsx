@@ -17,7 +17,7 @@ export default function () {
 
         <Image
           src="/images/logofo.png"
-          alt="logo"
+          alt="Nigerian Soup Kitchen logo"
           width={150}
           height={200}
           className=""
@@ -34,7 +34,7 @@ export default function () {
         <Link href="/#subscribe">Subscribe</Link>
       </div>
       <p className="text-center text-gray-400 text-sm mt-6">
-        © {new Date().getFullYear()} Soups. All rights reserved.
+        © {new Date().getFullYear()} Nigerian Soup Kitchen. All rights reserved.
       </p>
       <p className="text-sm text-gray-500 text-center mt-2">
         Disclaimer: Images used on this site do not belong to me. All rights

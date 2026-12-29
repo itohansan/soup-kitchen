@@ -1,9 +1,25 @@
+import { notFound } from "next/navigation";
 import Hero from "@/components/Hero";
 import { NIGERIAN_SOUPS } from "@/public/assets";
 
-export default async function soupDetails({ params }) {
-  console.log("PARAMS:", params);
+// Give each recipe its own title and description for search and sharing.
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const soup = NIGERIAN_SOUPS.find((s) => s.slug === slug);
+  if (!soup) return {};
 
+  const title = `${soup.name} | Nigerian Soup Kitchen`;
+  const { description } = soup;
+  const images = [soup.images[0]];
+  return {
+    title,
+    description,
+    openGraph: { title, description, images },
+    twitter: { card: "summary_large_image", title, description, images },
+  };
+}
+
+export default async function soupDetails({ params }) {
   const { slug } = await params;
 
   const soup = NIGERIAN_SOUPS.find((s) => s.slug === slug);

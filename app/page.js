@@ -32,7 +32,7 @@ export default function Home() {
         <div className=" justify-center items-center ">
           <Image
             src="/images/faqL.jpg"
-            alt="Next.js logo"
+            alt="Two Nigerian soups served with swallow"
             width={380}
             height={48}
             priority
@@ -51,7 +51,7 @@ export default function Home() {
           <div className=" w-full  flex flex-col items-center pt-5 ">
             <Image
               src="/images/ingri.jpg"
-              alt="logo"
+              alt="Ingredients for a Nigerian soup"
               width={200}
               height={200}
               className="mb-6"

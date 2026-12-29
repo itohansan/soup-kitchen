@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://soup-kitchen-21zf.vercel.app"),
   title: "Nigerian Soup Kitchen | Authentic Nigerian Soup Recipes",
   description:
     "Nigerian Soup Kitchen is dedicated to sharing delicious, authentic Nigerian soup recipes for families, food lovers, and cooking enthusiasts.",
@@ -34,13 +35,13 @@ export const metadata = {
     title: "Nigerian Soup Kitchen",
     description:
       "Explore authentic Nigerian soup recipes made with love and tradition.",
-    url: "https://yourdomain.com", // Replace with your real domain when ready
+    url: "/",
     siteName: "Nigerian Soup Kitchen",
     type: "website",
     locale: "en_US",
     images: [
       {
-        url: "/images/og-default.jpg", // placeholder local image
+        url: "/images/hero.jpg",
         alt: "A bowl of authentic Nigerian soup",
       },
     ],
@@ -52,7 +53,7 @@ export const metadata = {
     title: "Nigerian Soup Kitchen",
     description:
       "Discover authentic Nigerian soup recipes and cooking inspiration.",
-    images: ["/images/og-default.jpg"],
+    images: ["/images/hero.jpg"],
   },
 
   robots: {

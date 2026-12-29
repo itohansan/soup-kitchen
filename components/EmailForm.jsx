@@ -7,7 +7,6 @@ export default function EmailForm() {
 
   const handleSubmit = (event) => {
     event.preventDefault();
-    console.log("submitted Email");
     alert("mail submitted");
     setEmail("");
   };

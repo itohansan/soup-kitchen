@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Nigerian Soup Kitchen
 
-## Getting Started
+A recipe site for eleven Nigerian soups, from Egusi and Ogbono to Gbegiri and Bitterleaf.
 
-First, run the development server:
+**Live demo:** https://soup-kitchen-21zf.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+![The recipe grid, with category filters above cards for Egusi, Ogbono, Oha, Afang and Edikaikong soup](docs/screenshot.png)
+
+## Features
+
+- Filter recipes by category, such as draw soups or vegetable soups
+- A page for each soup with ingredients, steps, cooking times, calories and the best swallows to serve with it
+- Recipe grid that goes from one column on phones to five on wide screens
+- Separate desktop and mobile navigation
+- Blog, FAQ, About and Contact pages
+
+## Built with
+
+- Next.js 15 (App Router) and React 19
+- Tailwind CSS
+- Animate.css and React Awesome Reveal for animation
+
+## How it's organised
+
+All recipes live in `public/assets.js`. One dynamic route, `app/soups/[slug]/page.js`, renders every recipe page, so adding a soup means adding one entry to that file.
+
+```
+app/                  Pages and layout
+app/soups/[slug]/     Recipe page
+components/           Navigation, hero, recipe list, forms
+public/assets.js      Recipe data
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Run it locally
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+You need Node.js.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/itohansan/soup-kitchen.git
+cd soup-kitchen
+npm install
+npm run dev
+```
 
-## Learn More
+Open http://localhost:3000.
 
-To learn more about Next.js, take a look at the following resources:
+## Known issues
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- The newsletter and contact forms don't send anything yet.
+- There are no automated tests.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Credits
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Food images are for demonstration only and belong to their owners.
